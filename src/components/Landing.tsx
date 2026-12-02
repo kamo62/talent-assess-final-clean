@@ -538,7 +538,7 @@ export default function LandingImproved() {
           <div className="mt-12 pt-8 border-t border-gray-800">
             <div className="flex flex-col md:flex-row justify-between items-center">
               <p className="text-gray-400 text-sm">
-                &copy; {new Date().getFullYear()} CodeZinto Assessments. All rights reserved.
+                &copy; {new Date().getFullYear()} CodeZinto Assessments
               </p>
               <div className="mt-4 md:mt-0 flex space-x-6">
                 <Link to="/privacy" className="text-gray-400 hover:text-white text-sm transition-colors">
